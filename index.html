@@ -184,19 +184,40 @@
 			box-shadow: 0 4px 12px rgba(75, 88, 110, 0.12);
 			transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
 		}
-		.publication-nav a[href="#physics-animation"] { background: #fff8f1; border-color: #f7dfcc; color: #d39a73; }
-		.publication-nav a[href="#talking-head"] { background: #f7f2fb; border-color: #e5daf2; color: #a38bc1; }
-		.publication-nav a[href="#computer-vision"] { background: #f1f8fc; border-color: #d5eaf5; color: #82abc5; }
+		.publication-nav a:nth-child(1) { background: #effaf5; border-color: #cfeee0; color: #568b74; }
+		.publication-nav a:nth-child(2) { background: #fff5ed; border-color: #f8dfca; color: #a87858; }
+		.publication-nav a:nth-child(3) { background: #f7f2fc; border-color: #e5d8f3; color: #8067a0; }
+		.publication-nav a:nth-child(4) { background: #eff8fd; border-color: #d2e9f6; color: #5d83a0; }
 
 		.publication-nav a:hover,
 		.publication-nav a:focus-visible {
+			color: #26384f;
 			transform: translateY(-2px);
 			box-shadow: 0 8px 18px rgba(75, 88, 110, 0.18);
+			filter: saturate(1.08);
 		}
 
 		.publication-nav a:focus-visible {
-			outline: 2px solid currentColor;
+			outline: 2px solid #a63838;
 			outline-offset: 3px;
+		}
+
+		a.paper-code {
+			display: inline-flex;
+			margin-left: 6px;
+			vertical-align: middle;
+			border-bottom: none;
+		}
+
+		a.paper-code:focus-visible {
+			outline: 2px solid #a63838;
+			outline-offset: 3px;
+		}
+
+		.paper-code img {
+			display: block;
+			height: 20px;
+			border: 0;
 		}
 
 		.pub-category-row {
@@ -219,6 +240,8 @@
 			text-transform: uppercase;
 		}
 
+		#embodied-ai .pub-category { color: #FD6C6C !important; }
+		#embodied-ai .pub-category::before, #embodied-ai .pub-category::after { background: rgba(253, 108, 108, 0.45) !important; }
 		#physics-animation .pub-category { color: #d39a73; }
 		#physics-animation .pub-category::before, #physics-animation .pub-category::after { background: #f7dfcc; }
 		#talking-head .pub-category { color: #a38bc1; }
@@ -340,7 +363,7 @@
 			color: #a38bc1;
 		}
 
-		.tag-corl {
+		.tag-embodied {
 			background: #fff1f1;
 			border-color: #ffcaca;
 			color: #fd6c6c;
@@ -414,6 +437,7 @@
 				<p> 
 					<a href="https://scholar.google.com/citations?user=jUSqsWkAAAAJ&hl=zh-CN&oi=ao"><img src="./pic/google_scholar.png" height="30px" style="margin-bottom:-3px"></a>
 					<a href="https://github.com/Ingrid789"><img src="./pic/github.jpg" height="30px" style="margin-bottom:-3px"></a>
+					<a href="https://x.com/Runyi_Ingrid_Yu"><img src="./pic/x.svg" alt="X (@Runyi_Ingrid_Yu)" height="30px" style="margin-bottom:-3px"></a>
 					<a href="https://www.xiaohongshu.com/user/profile/59eac0d8e8ac2b4f7adc593b"><img src="./pic/xiaohongshu.png" height="30px" style="margin-bottom:-3px"></a>
 				</p>
 			</td>
@@ -428,24 +452,31 @@
 <p>
 	I am a final (3rd) year phd student at <a href="https://hkust.edu.hk/zh-hans">HKUST</a>, supervised by <a href="https://cqf.io/">Qifeng Chen</a>. 
 	I obtained my Master's Degree from <a href="https://pku.edu.cn"> Peking University </a> in 2024 and Bachelor's Degree from <a href="https://www.bnu.edu.cn/">Beijing Normal University</a> in 2021. 
+	I used to be an intern at <a href="https://www.shlab.org.cn/">Shanghai AI Laboratory</a>, <a href="https://www.unitree.com/cn/">Unitree</a>, and <a href="https://www.msra.cn/">MSRA</a>.
 </p>
 <p>
-	My research interests include Physics Animation, Computer Vision, Machine Learning and their intersections. 
+	My research interests include Robotics, Computer Vision, Machine Learning and their intersections. 
 	From 2021 to 2022, I focused on the Transformer-based Understanding researches. 
 	From 2023 to 2024, I worked on image/video generation and talking head generation.   
-	Now, I am exploring the Physics Animation.
+	Now, I am exploring the Embodied AI, especially the Humanoid Manipulation.
 <p class="bio-note"><span class="bio-note-text"><span class="bio-note-icon" aria-hidden="true"></span>Cooperation and discussion are welcomed.</span></p>
-<p class="bio-note"><span class="bio-note-text"><span class="bio-note-icon" aria-hidden="true"></span>I am actively looking for my next role. Contact me if you know of a good fit! </span></p>
+<p class="bio-note"><span class="bio-note-text bio-note-highlight"><span class="bio-note-icon" aria-hidden="true"></span>I am actively looking for jobs. Contact me if you have good opportunities! </span></p>
 
 
 <h2 class="section-heading">News</h2>
 <div style="height: 240px; overflow: auto;">
 <ul>
 	<li>
-		[03/2025] One paper was accepted by <a href="https://neurips.cc/"> NeurIPS 2026 </a>.
+		[09/2026] Two papers were accepted by <a href="https://neurips.cc/"> NeurIPS 2026 </a>.
 	</li>
 	<li>
-		[03/2025] One paper was accepted by <a href="https://www.corl.org/"> CORL 2026 </a>.
+		[09/2026] Three paper was accepted by <a href="https://www.corl.org/"> CORL 2026 </a>.
+	</li>
+	<li>
+		[01/2026] One paper was accepted by <a href="https://2025.ieee-icra.org/"> ICRA 2026 </a>.
+	</li>
+	<li>
+		[03/2025] One paper was accepted by <a href="https://iccv.thecvf.com/"> ICCV 2025 </a>.
 	</li>
 	<li>
 		[03/2025] One paper was accepted by <a href="https://s2025.siggraph.org/"> SIGGRAPH 2025 </a>.
@@ -482,6 +513,106 @@
 	</li>
 </ul>
 </div>
+
+<h2 class="section-heading">Internship</h2>
+<table id="tbPublications" width="100%">
+	<tbody>
+	<tr>
+		<td width="306">
+		<img src="./internship/230077166.png" width="200px" style="box-shadow: 4px 4px 8px #ffffff">
+		</td>
+		<td>
+		<p><b> X Square Robot </b></p>
+		<p>July 2026 - now, World Model group, Shenzhen, China</p>
+		<p>Closely worked with <a href="https://shalfun.github.io/" target="_blank">Shalfun Li</a></p>
+		<em>Topic: World Action Model</em>
+		</td>
+	</tr>
+	<tr>&nbsp;</tr>
+	<tr>&nbsp;</tr>
+	</td>
+	<tr>
+		<td width="306">
+		<img src="./internship/NR.png" width="200px" style="box-shadow: 4px 4px 8px #ffffff">
+		</td>
+		<td>
+		<p><b> Noitom Robotics </b></p>
+		<p>Oct. 2025 - July 2026, Shenzhen, China </p>
+		<p>closely worked with <a href="https://leihan.org/" target="_blank">Lei Han</a></p>
+		<em>Topic: Humanoid Loco-Manipulation</em>
+		</td>
+	</tr>
+	<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+	<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+	<tr>
+		<td width="306">
+		<img src="./internship/Shlab.png" width="200px" style="box-shadow: 4px 4px 8px #ffffff">
+		</td>
+		<td>
+		<p><b> Shanghai AI Laboratory </b></p>
+		<p>Dec. 2024 - Sep. 2025, OpenRobotLab, Shanghai, China </p>
+		<p>closely worked with <a href="https://wangjingbo1219.github.io/" target="_blank">Jingbo Wang</a></p>
+		<em>Topic: Humanoid Scene Interatcion</em>
+		</td>
+	</tr>
+	<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+	<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+	<tr>
+		<tr>
+		<td width="306">
+		<img src="./internship/Unitree.png" width="200px" style="box-shadow: 4px 4px 8px #ffffff">
+		</td>
+		<td>
+		<p><b> Unitree </b></p>
+		<p>Apr. 2024 - Aug. 2024, Unitree, R&D departments, Hangzhou, China </p>
+		<p>closely worked with <a href="https://wyhuai.github.io/info/" target="_blank">Yinhuai Wang</a></p>
+		<em>Topic: Real World Humanoid-Object Interaction</em>
+		</td>
+	</tr>
+	<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+	<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+	<tr>
+		<td width="306">
+		<img src="./internship/Microsoft-logo.png" width="255px" style="box-shadow: 4px 4px 8px #ffffff">
+		</td>				
+		<td>
+		<p><b> Microsoft Research Asia </b></p>
+		<p>Apr. 2023 - Mar. 2024, Beijing, China </p>
+		<p>closely worked with <a href="https://www.microsoft.com/en-us/research/people/tianyuhe/" target="_blank">Tianyu He</a> and <a href="https://tan-xu.github.io/" target="_blank">Xu Tan</a> </p>
+		<em>Topic: Talking Head Generation</em>
+		</td>
+	</tr>
+	<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+	<!--########################-->
+</tbody></table>
 
 <h2 class="section-heading">Education</h2>
 <table id="tbPublications" width="100%">
@@ -533,6 +664,7 @@
 
 <h2 class="section-heading">Selected Publications</h2>
 <nav class="publication-nav" aria-label="Publication categories">
+	<a href="#embodied-ai">Embodied AI</a>
 	<a href="#physics-animation">Physics Animation</a>
 	<a href="#talking-head">Talking Head</a>
 	<a href="#computer-vision">Computer Vision</a>
@@ -540,20 +672,20 @@
 <table id="tbPublications" width="100%">
 	<tbody>
 		<!-- ------------------------ -->
-		<tr class="pub-category-row" id="physics-animation">
-			<td colspan="2"><span class="pub-category">Physics Animation</span></td>
+		<tr class="pub-category-row" id="embodied-ai">
+			<td colspan="2"><span class="pub-category">Embodied AI</span></td>
 		</tr>
 		<!--########################-->
 		<tr>
 			<td width="306">
-			<img src="./pub/2026_HiPHI.gif" width="285px" style="box-shadow: 4px 4px 8px #888">
+			<img src="./pub/2026_OmniContact.gif" width="285px" style="box-shadow: 4px 4px 8px #888">
 			</td>
 			<td>
-			<p><b> HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object-Interaction </b></p>
+			<p><b> OmniContact: Chaining Meta-Skills via Contact Flow for Generalizable Humanoid Loco-Manipulation </b></p>
 			<em>CORL 2026</em>
-			<p> Jiahao Ji*, Ji Ma*, Runhan Zhang*, <b>Runyi Yu</b>, Wenjia Wang, Weiheng Chi, Qianqian Peng, Weichao Yan, 
-				Yongfei Gu, Ye Tian, Ting Wu, Longwei Li, Chun Yuan, Ruoli Dai, Lei Han</p>
-			<p> [<a href="https://arxiv.org/abs/2510.11072">paper</a>] [<a href="https://noitom-robotics.github.io/hiphi/">project page</a>] [<a href="https://github.com/noitom-robotics/hiphi">code</a>]
+			<p> <b>Runyi Yu*</b>, Xiaoyi Lin*, Ji Ma, Yinhuai Wang, Koukou Luo, Jiahao Ji, Huayi Wang, Wenjia Wang, Runhan Zhang, Ping Tan, Ting Wu, Ruoli Dai, Qifeng Chen, Lei Han</p>
+			<p> [<a href="https://arxiv.org/pdf/2606.26201">paper</a>] [<a href="https://omnicontact.github.io">project page</a>]
+				<a class="paper-code" href="https://github.com/Ingrid789/OmniContact_sim2sim" aria-label="Code on GitHub: Ingrid789/OmniContact_sim2sim"><img src="https://img.shields.io/github/stars/Ingrid789/OmniContact_sim2sim?style=social&amp;logo=github&amp;label=Stars" alt="GitHub stars for Ingrid789/OmniContact_sim2sim" height="20" loading="lazy"></a>
 			</p>
 			</td>
 		</tr>
@@ -565,13 +697,119 @@
 		<!--########################-->
 		<tr>
 			<td width="306">
+			<img src="./pub/2026_HumanX.gif" width="285px" style="box-shadow: 4px 4px 8px #888">
+			</td>
+			<td>
+			<p><b> HumanX: Toward Agile and Generalizable Humanoid Interaction Skills from Human Videos </b></p>
+			<em>CORL 2026</em>
+			<p> Yinhuai Wang*, Qihan Zhao*, Yuen Fui Lau*, <b>Runyi Yu</b>, Hok Wai Tsui, Qifeng Chen, Jingbo Wang, Jiangmiao Pang, 
+				Ping Tan</p>
+			<p> [<a href="https://arxiv.org/abs/2602.02473">paper</a>] [<a href="https://wyhuai.github.io/human-x/">project page</a>]
+			</p>
+			</td>
+		</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<!--########################-->
+		<tr>
+			<td width="306">
+			<img src="./pub/2026_UMR.gif" width="285px" style="box-shadow: 4px 4px 8px #888">
+			</td>
+			<td>
+			<p><b> Unified Motion Retargeting for Humanoids with Learned Point Cloud Correspondence </b></p>
+			<em>Preprint Arxiv</em>
+			<p> Hanyang Cao*, Yuetong Fang*, Taesoo Kwon*, <b>Runyi Yu</b>, Ji Ma, Jing Tan, Yangchen Zhou, Baoze Du, Yi Gu, Yukang Gao, Ruoli Dai, Lei Han, Renjing Xu</p>
+			<p> [<a href="https://arxiv.org/pdf/2609.02134">paper</a>] [<a href="https://hanyang9.github.io/UMR/">project page</a>]
+				<a class="paper-code" href="https://github.com/hanyang9/UMR" aria-label="Code on GitHub: hanyang9/UMR"><img src="https://img.shields.io/github/stars/hanyang9/UMR?style=social&amp;logo=github&amp;label=Stars" alt="GitHub stars for hanyang9/UMR" height="20" loading="lazy"></a>
+			</p>
+			</td>
+		</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<!--########################-->
+		<tr>
+			<td width="306">
+			<img src="./pub/2026_HiPHI.gif" width="285px" style="box-shadow: 4px 4px 8px #888">
+			</td>
+			<td>
+			<p><b> HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object-Interaction </b></p>
+			<em>Preprint Arxiv</em>
+			<p> Jiahao Ji*, Ji Ma*, Runhan Zhang*, <b>Runyi Yu</b>, Wenjia Wang, Weiheng Chi, Qianqian Peng, Weichao Yan, 
+				Yongfei Gu, Ye Tian, Ting Wu, Longwei Li, Chun Yuan, Ruoli Dai, Lei Han</p>
+			<p> [<a href="https://arxiv.org/abs/2510.11072">paper</a>] [<a href="https://noitom-robotics.github.io/hiphi/">project page</a>]
+				<a class="paper-code" href="https://github.com/noitom-robotics/hiphi" aria-label="Code on GitHub: noitom-robotics/hiphi"><img src="https://img.shields.io/github/stars/noitom-robotics/hiphi?style=social&amp;logo=github&amp;label=Stars" alt="GitHub stars for noitom-robotics/hiphi" height="20" loading="lazy"></a>
+			</p>
+			</td>
+		</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<!--########################-->
+		<tr>
+			<td width="306">
+			<img src="./pub/2025_PhysHSI.gif" width="285px" style="box-shadow: 4px 4px 8px #888">
+			</td>
+			<td>
+			<p><b> PhysHSI: Towards a Real-World Generalizable and Natural Humanoid-Scene Interaction System </b></p>
+			<em>Preprint Arxiv</em>
+			<p> Huayi Wang*, Wentao Zhang*, <b>Runyi Yu*</b>, Tao Huang, Junli Ren, Feiyu Jia, Zirui Wang, 
+				Xiaojie Niu, Xiao Chen, Jiahe Chen, Qifeng Chen, Jingbo Wang, Jiangmiao Pang</p>
+			<p> [<a href="https://arxiv.org/abs/2510.11072">paper</a>] [<a href="https://why618188.github.io/physhsi/">project page</a>]
+				<a class="paper-code" href="https://github.com/InternRobotics/PhysHSI" aria-label="Code on GitHub: InternRobotics/PhysHSI"><img src="https://img.shields.io/github/stars/InternRobotics/PhysHSI?style=social&amp;logo=github&amp;label=Stars" alt="GitHub stars for InternRobotics/PhysHSI" height="20" loading="lazy"></a>
+			</p>
+			</td>
+		</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<!--########################-->
+		<tr>
+			<td width="306">
+			<img src="./pub/2025_Switch.gif" width="285px" style="box-shadow: 4px 4px 8px #888">
+			</td>
+			<td>
+			<p><b> Switch: Learning Agile Skills Switching for Humanoid Robots </b></p>
+			<em>ICRA 2026</em>
+			<p> Yuen Fui Lau*, Qihan Zhao*, Yinhuai Wang*, <b>Runyi Yu</b>, Hok Wai Tsui, Qifeng Chen, Ping Tan</p>
+			<p> [<a href="">paper</a>] [<a href="">project page</a>]
+			</p>
+			</td>
+		</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+		<tr>&nbsp</tr>
+
+		
+		
+
+
+
+		<tr class="pub-category-row" id="physics-animation">
+			<td colspan="2"><span class="pub-category">Physics Animation</span></td>
+		</tr>
+		<!--########################-->
+		<tr>
+			<td width="306">
 			<img src="./pub/2025_hot.gif" width="285px" style="box-shadow: 4px 4px 8px #888">
 			</td>
 			<td>
 			<p><b> HOT: Learning Generalizable Hand-Object Tracking from Synthetic Demonstrations </b></p>
 			<em>NeurIPS 2026</em>
 			<p> <b>Runyi Yu*</b>, Hok Wai Tsui*, Xiaoyi Lin*, Yinhuai Wang*, Hui Zhang, Qihan Zhao, Ke Fan,Miao Li, Jie Song, Jingbo Wang, Qifeng Chen, Ping Tan</p>
-			<p> [<a href="https://arxiv.org/abs/2512.19583">paper</a>] [<a href="https://ingrid789.github.io/hot/">project page</a>] [<a href="https://github.com/wyhuai/Hand-Object-Tracking">code</a>]
+			<p> [<a href="https://arxiv.org/abs/2512.19583">paper</a>] [<a href="https://ingrid789.github.io/hot/">project page</a>]
+				<a class="paper-code" href="https://github.com/wyhuai/Hand-Object-Tracking" aria-label="Code on GitHub: wyhuai/Hand-Object-Tracking"><img src="https://img.shields.io/github/stars/wyhuai/Hand-Object-Tracking?style=social&amp;logo=github&amp;label=Stars" alt="GitHub stars for wyhuai/Hand-Object-Tracking" height="20" loading="lazy"></a>
 			</p>
 			</td>
 		</tr>
@@ -589,7 +827,8 @@
 			<p><b> SkillMimic-V2: Learning Robust and Generalizable Interaction Skills from Sparse and Noisy Demonstrations </b></p>
 			<em>SIGGRAPH 2025</em>
 			<p> <b>Runyi Yu*</b>, Yinhuai Wang*, Qihan Zhao*, Hok Wai Tsui, Jingbo Wang, Ping Tan, Qifeng Chen</p>
-			<p> [<a href="https://arxiv.org/abs/2505.02094">paper</a>] [<a href="https://ingrid789.github.io/SkillMimicV2/">project page</a>] [<a href="https://github.com/Ingrid789/SkillMimic-V2">code</a>]
+			<p> [<a href="https://arxiv.org/abs/2505.02094">paper</a>] [<a href="https://ingrid789.github.io/SkillMimicV2/">project page</a>]
+				<a class="paper-code" href="https://github.com/Ingrid789/SkillMimic-V2" aria-label="Code on GitHub: Ingrid789/SkillMimic-V2"><img src="https://img.shields.io/github/stars/Ingrid789/SkillMimic-V2?style=social&amp;logo=github&amp;label=Stars" alt="GitHub stars for Ingrid789/SkillMimic-V2" height="20" loading="lazy"></a>
 			</p>
 			</td>
 		</tr>
@@ -607,7 +846,8 @@
 			<p><b> SkillMimic: Learning Basketball Interaction Skills from Demonstrations </b></p>
 			🏆 <em>CVPR 2025 Highlight</em>
 			<p> Yinhuai Wang*, Qihan Zhao*, <b>Runyi Yu*</b>, Hok Wai Tsui, Ailing Zeng, Jing Lin, Zhengyi Luo, Jiwen Yu, Xiu Li, Qifeng Chen, Jian Zhang, Lei Zhang, Ping Tan</p>
-			<p> [<a href="https://arxiv.org/abs/2406.08096">paper</a>] [<a href="https://ingrid789.github.io/SkillMimic/">project page</a>] [<a href="https://github.com/wyhuai/SkillMimic">code</a>]
+			<p> [<a href="https://arxiv.org/abs/2406.08096">paper</a>] [<a href="https://ingrid789.github.io/SkillMimic/">project page</a>]
+				<a class="paper-code" href="https://github.com/wyhuai/SkillMimic" aria-label="Code on GitHub: wyhuai/SkillMimic"><img src="https://img.shields.io/github/stars/wyhuai/SkillMimic?style=social&amp;logo=github&amp;label=Stars" alt="GitHub stars for wyhuai/SkillMimic" height="20" loading="lazy"></a>
 			</p>
 			</td>
 		</tr>
@@ -661,14 +901,14 @@
 		<tr>&nbsp</tr>
 		<tr>&nbsp</tr> -->
 		<!--########################-->
-		<!-- <tr>
+		<tr>
 			<td width="306">
 			<img src="./pub/2024_GAIA.gif" width="285px" style="box-shadow: 4px 4px 8px #888">
 			</td>
 			<td>
 			<p><b>GAIA: Data-driven Zero-shot Talking Avatar Generation</b></p>
-			<p> Tianyu He*, Junliang Guo*, <b>Runyi Yu*</b>, Yuchi Wang*, Jialiang Zhu, Kaikai An, Leyi Li, Xu Tan, Chunyu Wang, Han Hu, HsiangTao Wu, Sheng Zhao, Jiang Bian </p>
 			<em>ICLR 2024</em>
+			<p> Tianyu He*, Junliang Guo*, <b>Runyi Yu*</b>, Yuchi Wang*, Jialiang Zhu, Kaikai An, Leyi Li, Xu Tan, Chunyu Wang, Han Hu, HsiangTao Wu, Sheng Zhao, Jiang Bian </p>
 			<p> [<a href="https://arxiv.org/abs/2311.15230">paper</a>] [<a href="https://gaiavatar.github.io/gaia/">project page</a>]
 			</p>
 			</td>
@@ -681,7 +921,7 @@
 		
 		<tr class="pub-category-row" id="computer-vision">
 			<td colspan="2"><span class="pub-category">Computer Vision</span></td>
-		</tr> -->
+		</tr>
 		<!--########################-->
 		<tr>
 			<td width="306">
@@ -689,9 +929,10 @@
 			</td>
 			<td>
 			<p><b>LaPE: Layer-adaptive Position Embedding for Vision Transformers with Independent Layer Normalization</b></p>
-			<p> <b>Runyi Yu*</b>, Zhennan Wang*, Yinhuai Wang*, Kehan Li, Chang Liu, Haoyi Duan, Xiangyang Ji, Jie Chen </p>
 			<em>ICCV 2023</em>
-			<p> [<a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Yu_LaPE_Layer-adaptive_Position_Embedding_for_Vision_Transformers_with_Independent_Layer_ICCV_2023_paper.pdf">paper</a>] [<a href="https://github.com/Ingrid725/LaPE">code</a>] 
+			<p> <b>Runyi Yu*</b>, Zhennan Wang*, Yinhuai Wang*, Kehan Li, Chang Liu, Haoyi Duan, Xiangyang Ji, Jie Chen </p>
+			<p> [<a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Yu_LaPE_Layer-adaptive_Position_Embedding_for_Vision_Transformers_with_Independent_Layer_ICCV_2023_paper.pdf">paper</a>]
+				<a class="paper-code" href="https://github.com/Ingrid725/LaPE" aria-label="Code on GitHub: Ingrid725/LaPE"><img src="https://img.shields.io/github/stars/Ingrid725/LaPE?style=social&amp;logo=github&amp;label=Stars" alt="GitHub stars for Ingrid725/LaPE" height="20" loading="lazy"></a>
 			</p>
 			</td>
 		</tr>
@@ -729,7 +970,8 @@
 			<p><b>Unlimited-Size Diffusion Restoration</b></p>
 			<p> Yinhuai Wang, Jiwen Yu, <b>Runyi Yu</b>, Jian Zhang </p>
 			🏆<em>CVPR Workshop 2023 Oral</em>
-			<p> [<a href="https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/papers/Wang_Unlimited-Size_Diffusion_Restoration_CVPRW_2023_paper.pdf">paper</a>] [<a href="https://github.com/wyhuai/DDNM/tree/main/hq_demo">code</a>] 
+			<p> [<a href="https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/papers/Wang_Unlimited-Size_Diffusion_Restoration_CVPRW_2023_paper.pdf">paper</a>]
+				<a class="paper-code" href="https://github.com/wyhuai/DDNM/tree/main/hq_demo" aria-label="Code on GitHub: wyhuai/DDNM"><img src="https://img.shields.io/github/stars/wyhuai/DDNM?style=social&amp;logo=github&amp;label=Stars" alt="GitHub stars for wyhuai/DDNM" height="20" loading="lazy"></a>
 			</p>
 			</td>
 		</tr>
@@ -746,9 +988,10 @@
 			</td>
 			<td>
 			<p><b>Locality guidance for improving vision transformers on tiny datasets</b></p>
-			<p> Kehan Li*, <b>Runyi Yu*</b>, Zhennan Wang, Li Yuan, Guoli Song, Jie Chen</p>
 			<em>ECCV 2022</em>
-			<p> [<a href="https://arxiv.org/pdf/2207.10026">paper</a>] [<a href="https://github.com/lkhl/tiny-transformers">code</a>]
+			<p> Kehan Li*, <b>Runyi Yu*</b>, Zhennan Wang, Li Yuan, Guoli Song, Jie Chen</p>
+			<p> [<a href="https://arxiv.org/pdf/2207.10026">paper</a>]
+				<a class="paper-code" href="https://github.com/lkhl/tiny-transformers" aria-label="Code on GitHub: lkhl/tiny-transformers"><img src="https://img.shields.io/github/stars/lkhl/tiny-transformers?style=social&amp;logo=github&amp;label=Stars" alt="GitHub stars for lkhl/tiny-transformers" height="20" loading="lazy"></a>
 			</p>
 			</td>
 		</tr>
@@ -760,6 +1003,15 @@
 	</tbody>
 </table>
 
+<h2 class="section-heading" id="invited-talks">Invited Talks</h2>
+<ul>
+	<li>[08/2026] <b>World Robot Conference (WRC)</b> [<a href="https://www.bilibili.com/video/BV1dftt6CE88/?spm_id_from=333.1387.homepage.video_card.click" target="_blank" rel="noopener noreferrer">Talk</a>]</li>
+	<li>[09/2026] <b>Heart of Embodied Intelligence</b> [<a href="https://weixin.qq.com/sph/Ay4D1jtSz0" target="_blank" rel="noopener noreferrer">Talk</a>]</li>
+	<li>[09/2026] <b>Shenlan Academy</b> [<a href="https://www.shenlanxueyuan.com/open/course/312" target="_blank" rel="noopener noreferrer">Talk</a>]</li>
+	<li>[12/2025] <b>TechBeat</b> [<a href="https://www.techbeat.net/talk-info?id=1020" target="_blank" rel="noopener noreferrer">Talk</a>]</li>
+</ul>
+
+<!--
 <h2 class="section-heading">Community Services</h2>
 <div class="community-services">
 	<ul class="service-list">
@@ -767,7 +1019,7 @@
 			<div class="service-title">Conference Reviewer</div>
 			<div class="service-item-group">
 				<a class="service-tag tag-embodied" href="https://2026.corl.org/" target="_blank">CORL 2026</a>
-				<a class="service-tag tag-physics" href="https://s2026.siggraph.org/" target="_blank">Siggraph 2026</a>
+				<a class="service-tag tag-physics" href="#physics-animation" target="_blank">Physics Animation</a>
 				<a class="service-tag tag-cvpr" href="https://eccv.ecva.net/Conferences/2026" target="_blank">ECCV 2026</a>
 				<a class="service-tag tag-cvpr" href="https://cvpr.thecvf.com/Conferences/2026" target="_blank">CVPR 2026</a>
 				<a class="service-tag tag-cvpr" href="https://iccv.thecvf.com/Conferences/2025" target="_blank">ICCV 2025</a>
@@ -782,6 +1034,7 @@
 		</li>
 	</ul>
 </div>
+-->
 
 <div id="footer">
 	<div id="footer-text"></div>
