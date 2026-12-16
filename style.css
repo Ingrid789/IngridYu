@@ -604,7 +604,7 @@ footer .action:hover { color: var(--accent); }
   h2 { font-size: 32px; }
   .glints { left: -16%; top: 3%; }
   .filters a { padding: 8px 12px; font-size: 13.5px; }
-  .resources { gap: 16px; }
+  .resources { column-gap: 16px; }
   .positions li { grid-template-columns: 22% 1fr; }
   .positions .logo { grid-row: span 2; }
   .positions li > span { grid-area: 1/2; margin-bottom: 4px; }
@@ -636,7 +636,9 @@ footer .action:hover { color: var(--accent); }
   .paper { grid-template-columns: 1fr; gap: 18px; padding-block: 25px; }
   .venue { font-size: 13px; }
   .authors { font-size: 14px; margin-bottom: 9px; }
-  .resources { gap: 18px; }
+  .resources { column-gap: 18px; }
+  .resources:has(small) { column-gap: 12px; }
+  .resources small { font-size: 12.5px; }
   .resources a { padding-block: 5px; }
   .positions li { grid-template-columns: 24% 1fr; gap: 2px 5%; align-items: start; }
   .logo, #experience li .logo img { height: 58px; }
@@ -666,7 +668,7 @@ footer .action:hover { color: var(--accent); }
 @media (max-width: 360px) {
   .timeline li { grid-template-columns: 1fr; }
   .paper-group { scroll-margin-top: 195px; }
-  .resources { gap: 10px; }
+  .resources { column-gap: 10px; }
   .resources a { font-size: 13px; gap: 5px; }
 }
 @media (prefers-reduced-motion: no-preference) {
