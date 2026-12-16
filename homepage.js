@@ -75,43 +75,69 @@ copy.addEventListener('click', async () => {
 });
 
 const newsToggle = document.querySelector('#news-toggle');
-const previousNews = document.querySelectorAll('#updates li:nth-child(n + 4)');
+const newsItems = Array.from(document.querySelectorAll('#updates li'));
+const previousNews = newsItems.slice(3);
 function showNews(expanded) {
   previousNews.forEach(item => { item.hidden = !expanded; });
   newsToggle.setAttribute('aria-expanded', expanded);
-  newsToggle.querySelector('span').textContent = expanded ? 'Show less' : 'View all news';
+  newsToggle.querySelector('span').textContent = expanded ? 'Show less' : `View all ${newsItems.length}`;
 }
 if (previousNews.length) {
   newsToggle.hidden = false;
   showNews(false);
-  newsToggle.addEventListener('click', () => showNews(previousNews[0].hidden));
+  newsToggle.addEventListener('click', () => {
+    const expanding = previousNews[0].hidden;
+    showNews(expanding);
+    if (expanding && previousNews[0].getBoundingClientRect().bottom > window.innerHeight) {
+      document.querySelector('#news').scrollIntoView({ block: 'start' });
+    }
+  });
 }
 
 // Category links remain bookmarkable. Without scripting they jump to the relevant group.
-const filters = Array.from(document.querySelectorAll('.filters a'));
-const groups = document.querySelectorAll('.paper-group');
 const publications = document.querySelector('#publications');
+const filters = publications.querySelectorAll('.filters a, .subtopics a');
+const subtopics = publications.querySelector('.subtopics');
+const groups = publications.querySelectorAll('.paper-group');
+const modules = publications.querySelectorAll('.paper-module');
+
+// Use the same topics in the compact picker and the desktop links.
+const topicPicker = document.createElement('select');
+topicPicker.setAttribute('aria-label', 'Embodied AI topic');
+for (const link of subtopics.querySelectorAll('a')) {
+  topicPicker.add(new Option(link.textContent, link.hash));
+}
+subtopics.append(topicPicker);
+
 function showTopic(hash) {
   // Opening a different section must not change the height of the papers above it.
-  const chosen = filters.find(link => link.hash === (hash || '#publications'));
-  if (!chosen) return;
+  const target = document.getElementById(hash.slice(1) || publications.id);
+  if (target !== publications && !target?.matches('.paper-group, .paper-module')) return;
+  const group = target.closest('.paper-group');
+  const topic = target.closest('.paper-module');
+  subtopics.hidden = group !== subtopics.parentElement;
+  topicPicker.value = topic ? hash : topicPicker.options[0].value;
   for (const link of filters) {
-    if (link === chosen) link.setAttribute('aria-current', 'true');
+    const active = subtopics.contains(link) ? target : group || publications;
+    if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');
   }
-  for (const group of groups) {
-    group.hidden = chosen !== filters[0] && '#' + group.id !== chosen.hash;
-  }
+  for (const item of groups) item.hidden = group !== null && item !== group;
+  for (const item of modules) item.hidden = topic !== null && item !== topic;
   markLocation();
 }
+function selectTopic(hash) {
+  if (hash !== location.hash) history.pushState(null, '', hash);
+  showTopic(hash);
+  const top = publications.getBoundingClientRect().top;
+  if (top < 0 || top > window.innerHeight / 2) publications.scrollIntoView();
+}
+topicPicker.addEventListener('change', () => selectTopic(topicPicker.value));
 for (const link of filters) {
   link.addEventListener('click', event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    if (link.hash !== location.hash) history.pushState(null, '', link.hash);
-    showTopic(link.hash);
-    const top = publications.getBoundingClientRect().top;
-    if (top < 0 || top > window.innerHeight / 2) publications.scrollIntoView();
+    selectTopic(link.hash);
   });
 }
 window.addEventListener('hashchange', () => showTopic(location.hash));
